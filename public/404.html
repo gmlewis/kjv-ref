@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8">
   <title>KJV Ref</title>
+  <!-- Same first-paint background as index.html: a deep-linked tab that Chrome
+       restores is served this redirect page first, and without it the default
+       white canvas flashes before the redirect completes. Dark in both themes
+       for the same reason. -->
+  <style>
+    html { background-color: #0f0625; color-scheme: dark; }
+    body { margin: 0; padding: 1rem; color: #e2e8f0; font-family: system-ui, sans-serif; }
+  </style>
   <script type="text/javascript">
     // GitHub Pages SPA fallback.
     // When a deep link (e.g. /kjv-ref/books/Genesis/1) is refreshed, GitHub Pages

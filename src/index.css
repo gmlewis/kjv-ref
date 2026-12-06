@@ -32,6 +32,23 @@
   }
 }
 
+/*
+ * The inline <style> in index.html paints a dark canvas before this file loads
+ * so that waking a discarded ("sleeping") tab never flashes white — in either
+ * theme. Now that this stylesheet has loaded, drop that override: a transparent
+ * root lets <body>'s gradient become the canvas background again, exactly as
+ * before (including overscroll). Only the native color scheme is restored per
+ * theme.
+ */
+html {
+  background-color: transparent;
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
 /* ─── CSS custom properties ────────────────────────────────────────────────── */
 :root {
   --background: 0 0% 100%;

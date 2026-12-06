@@ -29,6 +29,27 @@
         }
       })();
     </script>
+    <!--
+      First-paint canvas color.
+
+      The app's styles live in `index.css` — a render-blocking stylesheet in
+      production and injected by the bundle in dev. Until it is applied the
+      browser paints its default white canvas, which is the bright flash you
+      see when Chrome wakes a discarded ("sleeping") tab and reloads the page.
+      Keeping a background in the HTML itself paints the right color on the
+      very first frame, before that stylesheet arrives.
+
+      The color is dark in BOTH themes: a white flash is just as painful in
+      light mode. Once `index.css` loads it makes the root transparent again,
+      so the active theme's body gradient becomes the canvas background exactly
+      as before, and the native color scheme is restored there too.
+    -->
+    <style>
+      html {
+        background-color: #0f0625;
+        color-scheme: dark;
+      }
+    </style>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>KJV Ref — Bible Memorization</title>
