@@ -1,0 +1,1 @@
+import{F as r}from"./index-Bb9C8ckd.js";import"./index-BgrKbpYK.js";import"./Game-D46g9Gq7.js";var t="@@MAT4_STORAGE_F64@@";function o(){return new r(16)}o[t]=!0;export{t as MAT4_STORAGE_F64_BUILD_TAG,o as allocateF64Mat4};
