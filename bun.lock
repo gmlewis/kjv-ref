@@ -5,7 +5,7 @@
     "": {
       "name": "kjv-memorize",
       "dependencies": {
-        "@babylonjs/lite": "^1.43.0",
+        "@babylonjs/lite": "^1.44.0",
         "date-fns": "^3.6.0",
         "lucide-react": "^0.294.0",
         "minisearch": "^7.2.0",
@@ -19,7 +19,7 @@
         "@tailwindcss/postcss": "^4.3.5",
         "@testing-library/jest-dom": "^6.10.0",
         "@testing-library/react": "^14.3.1",
-        "@types/node": "^25.9.12",
+        "@types/node": "^25.9.13",
         "@types/react": "^18.3.31",
         "@types/react-dom": "^18.3.7",
         "@vitejs/plugin-react": "^4.7.0",
@@ -80,7 +80,7 @@
 
     "@babel/types": ["@babel/types@7.29.15", "", { "dependencies": { "@babel/helper-string-parser": "^7.29.15", "@babel/helper-validator-identifier": "^7.29.7" } }, "sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ=="],
 
-    "@babylonjs/lite": ["@babylonjs/lite@1.43.0", "", { "dependencies": { "@types/webxr": "^0.5.0" }, "peerDependencies": { "@babylonjs/havok": "^1.3.0", "@webgpu/types": "^0.1.52" }, "optionalPeers": ["@babylonjs/havok", "@webgpu/types"] }, "sha512-TAAo0Vy8PBN1v5aNJnbRXwiOgkCKkMcpl7ofpXVvpQtXXyZ48yEJr/cgFgHMiy0+/QtoFU8QTbBRHYcv6kzDow=="],
+    "@babylonjs/lite": ["@babylonjs/lite@1.44.0", "", { "dependencies": { "@types/webxr": "^0.5.0" }, "peerDependencies": { "@babylonjs/havok": "^1.3.0", "@webgpu/types": "^0.1.52" }, "optionalPeers": ["@babylonjs/havok", "@webgpu/types"] }, "sha512-P3+yJBu0sHhWZ6UK7A+c5ZcJWThMRS3D5sbPybYFWh1qT0SFpz7rk4QRHBgSJPdm8+nEDEJerKxW3Q+vW9DszQ=="],
 
     "@csstools/color-helpers": ["@csstools/color-helpers@5.1.0", "", {}, "sha512-S11EXWJyy0Mz5SYvRmY8nJYTFFd1LCNV+7cXyAgQtOOuzb4EsgfqDufL+9esx72/eLhsRdGZwaldu/h+E4t4BA=="],
 
@@ -326,7 +326,7 @@
 
     "@types/estree": ["@types/estree@1.0.10", "", {}, "sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g=="],
 
-    "@types/node": ["@types/node@25.9.12", "", { "dependencies": { "undici-types": ">=7.24.0 <7.24.7" } }, "sha512-49uWGmIcvfuuEnFIm83Pn7MGcDvdY8UQ3v3DF4O0ouWbElWTaT/HudacSntQwFrnLAgiMoKtXEVV5dFC+DZ2cQ=="],
+    "@types/node": ["@types/node@25.9.13", "", { "dependencies": { "undici-types": ">=7.24.0 <7.24.7" } }, "sha512-vzPPlEs2Veumo9M6+khDmALe3ToEonwvctSNFye/nwEFS3KhUzyxCKfZkbZLnDi03qF4PfUiB81X7thgjAbntg=="],
 
     "@types/prop-types": ["@types/prop-types@15.7.15", "", {}, "sha512-F6bEyamV9jKGAFBEmlQnesRPGOQqS2+Uwi0Em15xenOxHaf2hv6L8YCVn3rPdPJOiJfPiCnLIRyvwVaqMY3MIw=="],
 
