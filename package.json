@@ -17,7 +17,7 @@
     "render-scenery": "bun run scripts/render-scenery.ts"
   },
   "dependencies": {
-    "@babylonjs/lite": "^1.43.0",
+    "@babylonjs/lite": "^1.44.0",
     "date-fns": "^3.6.0",
     "lucide-react": "^0.294.0",
     "minisearch": "^7.2.0",
@@ -31,7 +31,7 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",
-    "@types/node": "^25.9.12",
+    "@types/node": "^25.9.13",
     "@types/react": "^18.3.31",
     "@types/react-dom": "^18.3.7",
     "@vitejs/plugin-react": "^4.7.0",
